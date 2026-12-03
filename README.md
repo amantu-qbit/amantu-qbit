@@ -29,7 +29,7 @@ A reproducible LLM-as-a-judge experiment: 11 graders, 120 human-scored essays, 1
 
 ## 🎮 FiveM scripts
 
-Commercial Lua scripts for QBCore, ESX and standalone servers, sold on Tebex. They all run on one shared `fsh-lib` bridge that detects the framework and 9+ inventory systems, so one codebase works on any server. The catalog covers crafting, weapon tuning, vehicle stashes and roleplay economy systems.
+Commercial Lua scripts for QBCore, ESX and standalone servers, sold on Tebex at **[fivemscripthub.com](https://fivemscripthub.com/)**. They all run on one shared `fsh-lib` bridge that detects the framework and 9+ inventory systems, so one codebase works on any server. The catalog covers crafting, weapon tuning, vehicle stashes and roleplay economy systems.
 
 ## 🧰 Stack
 
