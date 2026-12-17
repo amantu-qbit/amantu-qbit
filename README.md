@@ -22,6 +22,7 @@ A reproducible LLM-as-a-judge experiment: 11 graders, 120 human-scored essays, 1
 
 ## 💼 Selected work (closed source)
 
+- **[Maatha Khulo](https://maathakhulo.com)**: a browser game that teaches Python, SQL, Rust, hardware and MATLAB-compatible code, with a checked exercise behind every step. *Next.js, Express, SQLite, Docker.*
 - **SalesLeon**: multi-tenant AI commerce platform. Conversational AI takes orders and answers customers on WhatsApp, TikTok, Facebook and the web, and one backend serves many brands. *Python 3.12, FastAPI, OpenAI, Claude, Gemini.*
 - **AmirusSMS**: bulk SMS platform with campaigns, provider failover, queueing and delivery analytics. *Next.js, Node.js, Twilio, Docker.*
 - **Amirus Studio**: studio website and brand system. A runtime theme engine swaps colour palettes and logos without a rebuild. *SvelteKit 2, Svelte 5.*
